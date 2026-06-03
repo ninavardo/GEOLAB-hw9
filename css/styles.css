@@ -1,0 +1,108 @@
+.background {
+  height: 100vh;
+  background: linear-gradient(
+    to bottom left,
+    #ccc,
+    #fff,
+    #afa3a3,
+    #ffffff,
+    #656565,
+    #ccc
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ball {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: linear-gradient(
+    to bottom,
+    rgb(103, 103, 194),
+    rgb(125, 125, 230),
+    rgb(143, 143, 234),
+    rgb(155, 155, 234),
+    rgb(74, 74, 242),
+    rgb(49, 49, 239)
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.line {
+  width: 400px;
+  height: 400px;
+  /* border: 3px solid black; */
+  top: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  animation-name: geolab;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-duration: 7s;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  background: url(../images/geolabii.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  left: 60px;
+}
+
+.sun-line {
+  width: 600px;
+  height: 600px;
+    /* border: 3px solid black; */
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  border-radius: 50%;
+  animation: sun;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-duration: 7s;
+}
+
+.sun {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(
+    to bottom,
+    rgb(220, 115, 39),
+    rgb(220, 146, 66),
+    rgb(220, 184, 66),
+    rgb(243, 243, 105),
+    rgb(253, 253, 85)
+  );
+  position: absolute;
+  top: -30px;
+}
+
+@keyframes geolab {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes sun {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
